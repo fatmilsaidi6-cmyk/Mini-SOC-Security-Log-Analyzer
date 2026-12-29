@@ -1,0 +1,62 @@
+Student Project Report
+
+Do the following:
+
+1. In the table below, list the dates, amount of time spent, and
+description of the work that you did on your project. Follow the example
+that is in the first row of the table below. Include the time you spent
+doing any of the following:
+    a. discussing your project with your teacher, tutor, or fellow students
+    b. researching by reading articles and watching applicable videos
+    c. designing your project by drawing diagrams and other applicable documents
+    d. writing experimental code
+    d. writing code for your project
+    e. writing test functions
+    f. debugging your code
+    g. any other activity that helped you complete your project
+
+======================Student Project Report==========================
+
+|Date        | Time Spent (hours)   |  Description of Work
+|            |                      |
+|2026-12-01  |1.5                   |Planned the Mini SOC Security Log Analyzer project. Researched Python file handling, dictionaries, security logs, and basic log analysis. Considered the main features the program would need.
+|            |                      |
+|2026-12-02  |2.0                   |Designed the program structure and began writing code to read security log files, separate log entries into fields, and convert records into dictionaries. Tested the file-reading and parsing functions.
+|            |                      |
+|2026-12-03  |2.5                   |Developed functions to count successful and failed login attempts. Experimented with different approaches to analyzing login records and tested the functions using sample security log data.
+|            |                      |
+|2026-12-04  |2.0                   |Implemented suspicious IP detection using Python's Counter module. Tested the detection threshold and modified the sample log data to include additional failed login attempts from different IP addresses.
+|            |                      |
+|2026-12-05  |3.0                   |Developed the security report generation function. Tested the complete program, examined unexpected results, investigated errors, and worked on debugging and improving the report output.
+|            |                      |
+|2026-12-06  |3.0                   |Created a separate automated testing file using Python's unittest framework. Wrote 12 test cases covering file reading, parsing, login analysis, suspicious IP detection, report generation, and integration testing. Ran the tests, investigated a failed test caused by a mismatch in expected and actual data, and corrected the test expectation.
+|            |
+|Total       |14.0
+
+Completed the Mini SOC Security Log Analyzer, including program development, testing, debugging, and automated verification.
+======================Student Project Report==========================
+
+2. In Canvas, submit this completed text file, your Python program, your
+Python test file, and any project data files such as .txt and .csv files and
+link to video walkthrough if needed.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
